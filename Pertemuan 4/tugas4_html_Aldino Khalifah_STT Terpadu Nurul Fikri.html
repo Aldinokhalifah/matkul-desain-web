@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 4 Frame</title>
+    <style>
+        frameset {
+            border: 2px solid #333;
+        }
+
+        frame {
+            border: 1px solid #666;
+        }
+    </style>
+</head>
+<frameset rows="80%, 60%, 100%, 20%" border="1">
+    <frame src="header.html" scrolling="no">
+    <frame src="navigation.html" scrolling="no">
+    <frameset cols="30%, 40%, 30%">
+        <frame src="left.html">
+        <frame src="home.html" name="main">
+        <frame src="right.html">
+    </frameset>
+    <frame src="footer.html" scrolling="no">
+</frameset>
+</html>
